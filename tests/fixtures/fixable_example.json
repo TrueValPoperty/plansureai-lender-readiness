@@ -1,0 +1,46 @@
+{
+  "site": {
+    "address": "789 Fixable Road",
+    "postcode": "OX1 1AA",
+    "local_authority": "Oxford"
+  },
+  "planning": {
+    "status": "GRANTED",
+    "reference": "PP/2024/11111",
+    "conditions": [],
+    "restrictions": [],
+    "planning_refused": false,
+    "aonb": false,
+    "tpo": false,
+    "agricultural_restriction": false,
+    "section_106": "none"
+  },
+  "land": {
+    "ownership_confirmed": true,
+    "title_number": "FIX123",
+    "access_rights": "CONFIRMED",
+    "contamination_risk": "LOW",
+    "flood_zone": "1",
+    "ground_conditions": "TESTED",
+    "remediation_plan": true,
+    "flood_mitigation": true
+  },
+  "technical": {
+    "cost_plan_exists": true,
+    "cost_plan_professional": true,
+    "drawings_set": "FULL",
+    "spec_document": true,
+    "cost_plan_age_months": 13,
+    "drawings_complete": true
+  },
+  "financial": {
+    "budget_total": 350000,
+    "equity_available": 100000,
+    "income_verified": true,
+    "credit_check_passed": true,
+    "self_employed": false,
+    "trading_years": null,
+    "credit_score": 700,
+    "debt_to_income_ratio": 0.3
+  }
+}

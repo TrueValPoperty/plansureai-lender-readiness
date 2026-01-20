@@ -1,0 +1,46 @@
+{
+  "site": {
+    "address": "456 Test Lane",
+    "postcode": "M1 1AA",
+    "local_authority": "Manchester"
+  },
+  "planning": {
+    "status": "GRANTED",
+    "reference": "PP/2024/67890",
+    "conditions": [],
+    "restrictions": [],
+    "planning_refused": false,
+    "aonb": false,
+    "tpo": false,
+    "agricultural_restriction": false,
+    "section_106": "none"
+  },
+  "land": {
+    "ownership_confirmed": true,
+    "title_number": "XYZ789",
+    "access_rights": "CONFIRMED",
+    "contamination_risk": "LOW",
+    "flood_zone": "1",
+    "ground_conditions": "TESTED",
+    "remediation_plan": true,
+    "flood_mitigation": true
+  },
+  "technical": {
+    "cost_plan_exists": false,
+    "cost_plan_professional": null,
+    "drawings_set": "FULL",
+    "spec_document": true,
+    "cost_plan_age_months": null,
+    "drawings_complete": true
+  },
+  "financial": {
+    "budget_total": 400000,
+    "equity_available": 120000,
+    "income_verified": true,
+    "credit_check_passed": true,
+    "self_employed": false,
+    "trading_years": null,
+    "credit_score": 700,
+    "debt_to_income_ratio": 0.3
+  }
+}
